@@ -20,7 +20,7 @@ def tpose2012to2013(prefix):
     delta_t = 1440/itPerFile * 60
     tpose_ds = open_mdsdataset(data_dir=data_dir,grid_dir=grid_dir,iters=intervals,prefix=prefix,ref_date=ref_date,delta_t=delta_t)
 
-    folder_months = ['mar2012/diags/','may2012/diags/','jul2012/diags/','sep2012/diags_iter7_daily/','nov2012/diags_new/']
+    folder_months = ['mar2012/diags/','may2012/diags/','jul2012/diags/','sep2012/diags_iter7_daily/','nov2012/diags_jul2026/']
     ref_dates = ['2012-02-29 12:0:0', '2012-04-30 12:0:0', '2012-06-30 12:0:0', '2012-08-31 12:0:0', '2012-10-31 12:0:0']
     folder_days = np.array([61,61,62,61,61])
     itPerFile = [72, 72, 72, 48, 72]
@@ -42,7 +42,7 @@ def tpose2012to2013(prefix):
     num_diags = 31+28 + offset #
     itPerFile = 72 # 1 day
     intervals = range(offset*itPerFile,itPerFile*num_diags,itPerFile)
-    data_dir = data_parent_dir + 'jan2013/diags_daily/'
+    data_dir = '/data/SO6/TPOSE_diags/tpose6/jan2013/diags_daily/'  # moved from averdy SO3 tree
     ref_date = '2012-12-31 12:0:0'
     delta_t = 1440/itPerFile * 60  # calculate the minutes per timestep and multiply by 60 to get delta_t in seconds
     new = open_mdsdataset(data_dir=data_dir,grid_dir=grid_dir,iters=intervals,prefix=prefix,ref_date=ref_date,delta_t=delta_t)
@@ -116,7 +116,7 @@ def tpose2012to2013_kpp(prefix):
     num_diags = 31+28 + offset #
     itPerFile = 72 # 1 day
     intervals = range(itPerFile,itPerFile*num_diags,itPerFile)
-    data_dir = data_parent_dir + 'jan2013/diags_daily/'
+    data_dir = '/data/SO6/TPOSE_diags/tpose6/jan2013/diags_daily/'  # moved from averdy SO3 tree
     ref_date = '2012-12-31 0:0:0'
     delta_t = 1440/itPerFile * 60  # calculate the minutes per timestep and multiply by 60 to get delta_t in seconds
     new = open_mdsdataset(data_dir=data_dir,grid_dir=grid_dir,iters=intervals,prefix=prefix,ref_date=ref_date,delta_t=delta_t)
@@ -161,7 +161,7 @@ def tpose2012(prefix):
     delta_t = 1440/itPerFile * 60 
     tpose_ds = open_mdsdataset(data_dir=data_dir,grid_dir=grid_dir,iters=intervals,prefix=prefix,ref_date=ref_date,delta_t=delta_t)
 
-    folder_months = ['mar2012/diags/','may2012/diags/','jul2012/diags/','sep2012/diags_iter7_daily/','nov2012/diags_new/']
+    folder_months = ['mar2012/diags/','may2012/diags/','jul2012/diags/','sep2012/diags_iter7_daily/','nov2012/diags_jul2026/']
     ref_dates = ['2012-02-29 12:0:0', '2012-04-30 12:0:0', '2012-06-30 12:0:0', '2012-08-31 12:0:0', '2012-10-31 12:0:0']
     folder_days = np.array([61,61,62,61,52]) # december should capture the last day of the year (need to be end inclusive)
     itPerFile = [72, 72, 72, 48,72]
@@ -229,7 +229,7 @@ def tpose2012_4month(prefix):
     num_diags = 120  #
     itPerFile = 72 # 1 day
     intervals = range(itPerFile,itPerFile*(num_diags+1),itPerFile)
-    data_dir = data_parent_dir + 'nov2012/diags_new/'
+    data_dir = data_parent_dir + 'nov2012/diags_jul2026/'
 
     dsNov = open_mdsdataset(data_dir=data_dir,grid_dir=grid_dir,iters=intervals,prefix=prefix)
 

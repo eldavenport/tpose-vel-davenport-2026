@@ -1,0 +1,5 @@
+Across the moorings locations, the average depth of the EUC core shifts from 142 m, 112 m, and 83 m in TPOSE-noVel to 132 m, 97 m, and 69 m in TPOSE-Vel
+
+170W: TPOSE-noVel 142.5 m, TPOSE-Vel 132.4 m, change -10.1 m
+140W: TPOSE-noVel 111.9 m, TPOSE-Vel 96.9 m, change -15.0 m
+110W: TPOSE-noVel 82.6 m, TPOSE-Vel 69.4 m, change -13.2 m
