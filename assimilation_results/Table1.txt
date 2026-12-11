@@ -2,10 +2,12 @@
 \caption{RMSD and correlation comparison between TPOSE-Vel, TPOSE-noVel, and velocity observations at the three ADCP locations and the two 10-m current meter (CUR METER) locations. Shear is not computed at the current meters (single depth). The first column gives each component's share of all valid assimilated velocity observations (hourly, all depths, Sep 2012--Jun 2013). The change between the TPOSE simulations, $\Delta$(T-Vel, T-noVel), is shown in the fourth and seventh columns. Negative RMSD delta values indicate decreased RMSD in TPOSE-Vel relative to TPOSE-noVel, and positive correlation delta indicates increased model-data correlation in TPOSE-Vel.}
 \label{table:results}
 \begin{center}
+\small
+\setlength{\tabcolsep}{4pt}
 \begin{tabular}{lccccccc}
 \hline\hline
  & Share of & \multicolumn{3}{c}{RMSD} & \multicolumn{3}{c}{Correlation} \\
- & vel. obs & TPOSE-noVel & TPOSE-Vel & $\Delta$(T-Vel, T-noVel) & TPOSE-noVel & TPOSE-Vel & $\Delta$(T-Vel, T-noVel) \\
+ & vel. obs & TPOSE-noVel & TPOSE-Vel & $\Delta$ & TPOSE-noVel & TPOSE-Vel & $\Delta$ \\
  & (\%) & (m/s or s$^{-1}$) & (m/s or s$^{-1}$) & (\% change) & (—) & (—) & (\% change) \\
 \hline
 \multicolumn{8}{l}{\textit{0$^{\circ}$N, 170$^{\circ}$W (ADCP)}} \\
