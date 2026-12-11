@@ -14,21 +14,21 @@ STATS = os.path.join(HERE, 'table1_stats.json')
 OUT = os.path.join(HERE, 'Table1.txt')
 
 LONS = {'170W': 'ADCP', '140W': 'ADCP', '110W': 'ADCP',
-        '147E': 'CUR METER', '156E': 'CUR METER'}
-VARS = {'u': 'Zonal Velocity (m/s)',
-        'v': 'Meridional Velocity (m/s)',
-        'dudz': 'Zonal Shear (s$^{-1}$)',
-        'dvdz': 'Meridional Shear (s$^{-1}$)'}
+        '147E': 'CUR', '156E': 'CUR'}
+VARS = {'u': 'U (m/s)',
+        'v': 'V (m/s)',
+        'dudz': 'U shear (s$^{-1}$)',
+        'dvdz': 'V shear (s$^{-1}$)'}
 
 HEADER = r"""\begin{table}[htbp]
-\caption{RMSD and correlation comparison between TPOSE-Vel, TPOSE-noVel, and velocity observations at the three ADCP locations and the two 10-m current meter (CUR METER) locations. Shear is not computed at the current meters (single depth). The first column gives each component's share of all valid assimilated velocity observations (hourly, all depths, Sep 2012--Jun 2013). The change between the TPOSE simulations, $\Delta$(T-Vel, T-noVel), is shown in the fourth and seventh columns. Negative RMSD delta values indicate decreased RMSD in TPOSE-Vel relative to TPOSE-noVel, and positive correlation delta indicates increased model-data correlation in TPOSE-Vel.}
+\caption{RMSD and correlation comparison between TPOSE-Vel, TPOSE-noVel, and velocity observations at the three ADCP locations and the two 10-m current meter (CUR) locations. Shear is not computed at the current meters (single depth). The first column gives each component's share of all valid assimilated velocity observations (hourly, all depths, Sep 2012--Jun 2013). The change between the TPOSE simulations, $\Delta$(T-Vel, T-noVel), is shown in the fourth and seventh columns. Negative RMSD delta values indicate decreased RMSD in TPOSE-Vel relative to TPOSE-noVel, and positive correlation delta indicates increased model-data correlation in TPOSE-Vel.}
 \label{table:results}
 \begin{center}
 \small
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{lccccccc}
 \hline\hline
- & Share of & \multicolumn{3}{c}{RMSD} & \multicolumn{3}{c}{Correlation} \\
+ & Share of & \multicolumn{3}{c}{RMSD} & \multicolumn{3}{c}{Correlation} \\ \cline{3-5}\cline{6-8}
  & vel. obs & TPOSE-noVel & TPOSE-Vel & $\Delta$ & TPOSE-noVel & TPOSE-Vel & $\Delta$ \\
  & (\%) & (m/s or s$^{-1}$) & (m/s or s$^{-1}$) & (\% change) & (—) & (—) & (\% change) \\
 \hline
